@@ -33,6 +33,7 @@ jobs:
         if: github.event.action != 'closed'
         uses: actions/checkout@v5
         with:
+          fetch-depth: 0
           path: pr-source
 
       - name: Setup Hugo
