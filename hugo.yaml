@@ -2,6 +2,15 @@ baseURL: https://isct-kirara.github.io/
 
 defaultContentLanguage: ja
 
+enableGitInfo: true
+
+frontmatter:
+  date:
+    - date
+    - ":git"
+    - publishDate
+    - lastmod
+
 hasCJKLanguage: true
 
 locale: ja-jp
@@ -46,6 +55,11 @@ module:
     path: github.com/imfing/hextra
 
 params:
+  blog:
+    list:
+      sortBy: date
+      sortOrder: desc
+
   description: きらら作品が好きな学生の集まる、東京科学大学の非公認サークルです
 
   images:
