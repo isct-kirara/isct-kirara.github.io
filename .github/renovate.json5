@@ -7,9 +7,16 @@
   ],
   "packageRules": [
     {
-      "matchManagers": ["gomod"],
-      "matchDepTypes": ["indirect"],
+      "matchManagers": [
+        "gomod"
+      ],
+      "matchDepTypes": [
+        "indirect"
+      ],
       "enabled": true,
     },
+  ],
+  "postUpdateOptions": [
+    "gomodTidy",
   ],
 }
