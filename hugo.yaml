@@ -4,7 +4,7 @@ defaultContentLanguage: ja
 
 hasCJKLanguage: true
 
-languageCode: ja-jp
+locale: ja-jp
 
 markup:
   goldmark:
